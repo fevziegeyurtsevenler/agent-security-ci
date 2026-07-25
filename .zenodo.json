@@ -1,0 +1,24 @@
+{
+  "title": "agent-security-ci",
+  "description": "GitHub Actions recipes to scan AI agent extensions with uncloak in CI (SARIF, fail-on).",
+  "creators": [
+    {
+      "name": "Yurtsevenler, Fevzi Ege",
+      "affiliation": "AltaySec"
+    }
+  ],
+  "keywords": [
+    "LLM security",
+    "AI security",
+    "prompt injection",
+    "agent security",
+    "OWASP LLM Top 10",
+    "CI",
+    "GitHub Actions",
+    "SARIF",
+    "DevSecOps"
+  ],
+  "license": "Apache-2.0",
+  "upload_type": "software",
+  "access_right": "open"
+}
