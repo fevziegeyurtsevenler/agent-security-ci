@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/banner.svg" alt="agent-security-ci" width="100%"></p>
+
 # agent-security-ci
 
 <p align="center">
