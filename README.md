@@ -372,3 +372,21 @@ New recipes, additional-scanner integrations, and better example fixtures are al
 [Apache-2.0](LICENSE) © Fevzi Ege Yurtsevenler
 
 <sub>Built as part of open research on Turkish- and multilingual-first LLM security. Maintainer: OWASP GenAI (LLM Top 10) contributor. If a recipe here stopped a bad install, a ⭐ helps others find it.</sub>
+
+---
+
+## İlgili AltaySec Kaynakları
+
+- 📖 [Skill Poisoning: SKILL.md Tedarik Zinciri Saldırısı ve ClawHavoc](https://altaysec.com.tr/arastirmalar/skill-poisoning-skillmd-tedarik-zinciri) — konunun derinlemesine Türkçe analizi
+- 🌐 [AltaySec Araştırmalar](https://altaysec.com.tr/arastirmalar/) — Türkçe yapay zekâ güvenliği yazıları
+
+## Atıf
+
+```bibtex
+@software{altaysec_agent_security_ci_2026,
+  author = {{AltaySec}},
+  title  = {agent-security-ci},
+  year   = {2026},
+  url    = {https://github.com/fevziegeyurtsevenler/agent-security-ci}
+}
+```
